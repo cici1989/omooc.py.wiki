@@ -1,5 +1,5 @@
 # 写给六个月前的自己——Markdown
-Markdown 的语法很简单，可以在 [Mastering Markdown](https://guides.github.com/features/mastering-markdown/) 或  [献给写作者的 Markdown 新手指南](http://www.jianshu.com/p/q81RER) 学习。我下面主要列出一些我学习过程中遇到并解决的问题。
+>Markdown 的语法并不复杂，可以在 [Mastering Markdown](https://guides.github.com/features/mastering-markdown/) 或  [献给写作者的 Markdown 新手指南](http://www.jianshu.com/p/q81RER) 学习。我下面主要列出一些我学习过程中遇到并解决的问题。
 ## Image篇
 ### Image的语法是 ！［图片名称（可不写）］（图片网址）
 ####示例：
