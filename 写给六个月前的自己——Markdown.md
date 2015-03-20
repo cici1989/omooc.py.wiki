@@ -2,10 +2,9 @@
 ## Image篇
 ### Image的语法是 ！［图片名称（可不写）］（图片网址）
 ####示例：
-![绣球](http://img1.ph.126.net/98nL-hAfJGVJ5zDbbT4QVg==/1063693937007477388.jpg)
+![郁金香](http://img0.ph.126.net/Mbd82mBgHvEbcTNesRQb0g==/980940293854622793.jpg)
 
 这是一张照片，而不是网络上的图片，那么本地图片如何获得一个网址？下面就是我的方法：
 ####本地图片获得网址
 * 注册一个网络相册
-如[网易相册](http://photo.163.com/?from=logo) ，将本地图片上传就可以。
-
+如[网易相册](http://photo.163.com/?from=logo) ，上传本地图片就可以。
